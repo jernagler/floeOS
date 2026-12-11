@@ -125,4 +125,5 @@ wvdial
 xdg-utils
 xfsprogs
 xl2tpd
+zram-generator
 zsh
